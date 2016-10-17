@@ -1,3 +1,5 @@
+indirizzo condivisibile: [inceneritore.desio.org](http://inceneritore.desio.org)
+
 ## Da fare
 
 - [ ] creare una pagina "Timeline" inserendo un elenco cronologico di tutti i fatti relativi all'inceneritore
