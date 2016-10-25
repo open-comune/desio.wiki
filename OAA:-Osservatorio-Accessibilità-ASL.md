@@ -1,3 +1,5 @@
+Link corto per la condivisione: https://bit.ly/desio-oaa
+
 ## Terminologia
 
 - ASL := Aziende Sanitarie Locali
