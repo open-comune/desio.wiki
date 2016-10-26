@@ -6,13 +6,13 @@ Link corto per la condivisione: https://bit.ly/desio-oaa
 - ATS := Agenzia di Tutela della Salute
 - ASST := Azienda Socio Sanitaria Territoriale
 - ADI := Assistenza Domiciliare Integrata
-- Ufficio ADI := Distretto di Desio, sede di via Ugo Foscolo 24/26, Desio ([link 1](http://www.aslmonzabrianza.it/ITA/Default.aspx?MOD=ASLPRE&SEZ=27&PAG=329&CAT=43&PRD=345), [link 2](http://www.aslmonzabrianza.it/user/WebApp/Servizi.aspx?COD=345))
+- Stabile di via Foscolo := via Ugo Foscolo 24/26, Desio ([link 1](http://www.aslmonzabrianza.it/ITA/Default.aspx?MOD=ASLPRE&SEZ=27&PAG=329&CAT=43&PRD=345), [link 2](http://www.aslmonzabrianza.it/user/WebApp/Servizi.aspx?COD=345))
 - ex Tribunale := via Guido Galli, Desio
 - POAS := Piani di Organizzazione Aziendale Strategica
 
 ## Preambolo
 
-L'ufficio ADI era di proprietà dell'ASL (Aziende Sanitarie Locali).
+Lo Stabile di via Foscolo era di proprietà dell'ASL (Aziende Sanitarie Locali).
 
 Erano note da tempo le problematiche di accessibilità dell'edificio e si è cercato un altro immobile per ospitarlo.
 
@@ -68,7 +68,7 @@ L'ASST di Monza comprende l'Ospedale San Gerardo, l'Ospedale di Desio, gli ambul
 
 In pratica sono stati accorpati gli ospedali e i *servizi territoriali*.
 
-L'ufficio ADI, che era ospedaliero, diventa di proprietà di quelli che ci sono dentro (ovvero l'ASST) che però *non ha più soldi per ristrutturare*.
+Lo Stabile di via Foscolo, che era ospedaliero, diventa di proprietà di quelli che ci sono dentro (ovvero l'ASST) che però *non ha più soldi per ristrutturare*.
 
 L'amministrazione di Desio è già andata 3 volte a parlare con il direttore dell'ASST ed è emerso che *una possibile soluzione è l'uso del seminterrato dell'ospedale di Desio*.
 
@@ -102,7 +102,7 @@ Non svolta perché è il primo PA.
 1. Richiesta all'ASST dell'analisi dei costi di ristrutturazione e adeguamento dei servizi, in modo da poter valutare soluzioni alternative sulla base della natura dell'importo
 2. Verifica della presenza di fondi su ATS invece che su ASST
 3. In alternativa a 1., verifica di fondi in Regione, avanzando lo scopo di mantenere la visione di territorialità della riforma
-4. In alternativa a 2., verifica della presenza di alternative che non richiedano costi, tra cui lo spostamento dell'ufficio ADI nell'ospedale di Desio
+4. In alternativa a 2., verifica della presenza di alternative che non richiedano costi, tra cui lo spostamento dello Stabile di via Foscolo nell'ospedale di Desio
 
 ## Piano di Azione 2
 
