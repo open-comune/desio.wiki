@@ -113,3 +113,7 @@ Data: 2016-12-10
 ### 2016-10-25
 
 > i Direttori Generali delle ATS e delle ASST devono presentare entro il 31 ottobre i POAS con l'elenco delle strutture di loro competenza. Per ogni struttura viene indicato l'uso. [Commento FB di Sara Montrasio](https://www.facebook.com/groups/823777737638221/permalink/1572869936062327/?comment_id=1572962596053061&comment_tracking=%7B%22tn%22%3A%22R%22%7D)
+
+### 2016-10-25
+
+![Articolo Il Giornale di Desio](https://raw.githubusercontent.com/open-comune/desio/master/images/articolo-asl.jpg)
