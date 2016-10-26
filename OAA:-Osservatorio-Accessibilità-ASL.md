@@ -82,29 +82,29 @@ Le analisi di costo della ristrutturazione e dell'adeguamento dei servizi dell'e
 
 La fonte primaria di informazioni in merito è il direttore dell'ASST, il Dottor Matteo Stocco ([fonte](http://hsgerardo.org/direzione)).
 
-## Azioni dell'amministrazione
+## Prossimi passi
 
-1. **PA** (Piano di Azione): definizione di un periodo operativo della durata di 1 mese e mezzo
-2. **Pianificazione**: all'inizio di un PA vengono generate delle aspettative/obiettivi per la cittadinanza, ovvero cosa si ha intenzione di fare e quali risultati ci si aspetta di ottenere durante il corso del PA
-3. **Retrospettiva**: al termine di un PA vengono comunicati gli aggiornamenti in relazione agli obiettivi pianificazione
-4. Le Pianificazioni e le Retrospettive confluiranno nella sezione Wiki di open.desio.org (questo documento)
+1. Definizione di un periodo operativo della durata di 1 mese e mezzo
+2. **Obiettivi**: all'inizio del periodo vengono generate delle aspettative/obiettivi per la cittadinanza, ovvero cosa si ha intenzione di fare e quali risultati ci si aspetta di ottenere durante il periodo
+3. **Retrospettiva**: al termine di un periodo vengono comunicati gli aggiornamenti in relazione agli obiettivi
+4. Gli Obiettivi e le Retrospettive confluiranno nella sezione Wiki di open.desio.org (questo documento)
 
-## Piano di Azione 1
+## Periodo #1
 
 Data: 2016-10-25
 
 ### Retrospettiva
 
-Non svolta perché è il primo PA.
+Non svolta perché è il primo periodo.
 
-### Pianificazione
+### Obiettivi
 
 1. Richiesta all'ASST dell'analisi dei costi di ristrutturazione e adeguamento dei servizi, in modo da poter valutare soluzioni alternative sulla base della natura dell'importo
 2. Verifica della presenza di fondi su ATS invece che su ASST
 3. In alternativa a 1., verifica di fondi in Regione, avanzando lo scopo di mantenere la visione di territorialità della riforma
 4. In alternativa a 2., verifica della presenza di alternative che non richiedano costi, tra cui lo spostamento dello Stabile di via Foscolo nell'ospedale di Desio
 
-## Piano di Azione 2
+## Periodo #2
 
 Data: 2016-12-10
 
