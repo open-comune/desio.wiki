@@ -103,6 +103,9 @@ Non svolta perché è il primo periodo.
 2. Verifica della presenza di fondi su ATS invece che su ASST
 3. In alternativa a 1., verifica di fondi in Regione, avanzando lo scopo di mantenere la visione di territorialità della riforma
 4. In alternativa a 2., verifica della presenza di alternative che non richiedano costi, tra cui lo spostamento dello Stabile di via Foscolo nell'ospedale di Desio
+5. Alla luce dell'articolo de Il Giornale di Desio (allegato) e in particolare al frammento "L'ufficio tecnico ASST sta predisponendo comunque una soluzione temporanea per andare incontro alle esigenze degli utenti e tamponare la situazione, in vista del trasferimento delle attività.", richiesta all'ASST dei dettagli (comprensivi di tempistiche) di questa "soluzione temporanea"
+
+Non verranno richiesti all'ASST i dettagli operativi (comprensivi di tempistiche) della soluzione di spostamento della sede di via Foscolo nell'ospedale di Desio, in quanto sarebbe un costo.
 
 ## Periodo #2
 
