@@ -1,3 +1,5 @@
+[Manifesto elettorale](https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2549/allegati/ELEZIONI%202021/manifesto-all-corretto.pdf)
+
 ## Liste e candidati sindaco
 
 ### SIMONE GARGIULO SINDACO
