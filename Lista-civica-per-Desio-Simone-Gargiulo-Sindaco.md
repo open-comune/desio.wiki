@@ -1,0 +1,1 @@
+[Candidati](https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2549/allegati/ELEZIONI%202021/lista-civica-per-desio-simone-gargiulo-sindaco.pdf)
