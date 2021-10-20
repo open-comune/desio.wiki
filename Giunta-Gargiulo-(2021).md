@@ -2,5 +2,4 @@
 
 ## Sindaco
 
-Simone Gargiulo
-
+[Simone Gargiulo](https://github.com/open-comune/desio/wiki/Simone-Gargiulo)
